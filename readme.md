@@ -27,7 +27,7 @@ This add-on simplifies the process. By reading the objects' bounding boxes in th
 
 ## Visual Demo
 
-Here you can see the tool in action, measuring the internal and external space of a room along the Y-axis:
+Measuring the internal and external space of a room along the Y-axis:
 
 <div>
     <img src="https://i.imgur.com/60dPc0u.png" alt="Blender Add-on UI Screenshot" width="500"/>
